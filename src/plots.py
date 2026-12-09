@@ -6,9 +6,7 @@ import matplotlib.pyplot as plt
 from typing import Dict, Optional, Sequence, Tuple
 from matplotlib.figure import Figure
 
-
-INVENTORY_COLOR = "tab:blue"
-SYMMETRIC_COLOR = "tab:orange"
+from src.config import INVENTORY_COLOR, SYMMETRIC_COLOR
 
 
 def _finish (
