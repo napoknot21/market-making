@@ -4,6 +4,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 from typing import Dict, Optional, Sequence, Tuple
+from pathlib import Path
 from matplotlib.figure import Figure
 
 from src.config import INVENTORY_COLOR, SYMMETRIC_COLOR
@@ -12,7 +13,7 @@ from src.config import INVENTORY_COLOR, SYMMETRIC_COLOR
 def _finish (
 
         fig : Optional[Figure] = None,
-        save_path : Optional[str] = None
+        save_path : Optional[Path] = None
 
     ) -> Figure :
     """
@@ -42,7 +43,7 @@ def plot_trajectory (
 
         q : np.ndarray,
 
-        save_path : Optional[str] = None,
+        save_path : Optional[Path] = None,
 
     ) -> Figure :
     """
@@ -85,7 +86,7 @@ def plot_pnl_distribution (
 
         bins : int = 50,
 
-        save_path : Optional[str] = None,
+        save_path : Optional[Path] = None,
 
     ) -> Figure :
     """
@@ -126,7 +127,7 @@ def plot_inventory_distribution (
         q_inventory : np.ndarray,
         q_symmetric : np.ndarray,
 
-        save_path : Optional[str] = None,
+        save_path : Optional[Path] = None,
 
     ) -> Figure :
     """
@@ -159,7 +160,7 @@ def plot_gamma_sensitivity (
         gammas : Sequence[float],
         results : Dict[str, Tuple[Sequence[float], Sequence[float]]],
 
-        save_path : Optional[str] = None,
+        save_path : Optional[Path] = None,
 
     ) -> Figure :
     """

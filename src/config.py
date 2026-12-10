@@ -1,7 +1,15 @@
 from __future__ import annotations
 
 from typing import List
+from pathlib import Path
 from dataclasses import dataclass
+
+
+# Project paths
+ROOT_DIR : Path = Path(__file__).resolve().parent.parent
+
+RESULTS_DIR_NAME : str = "results"
+RESULTS_DIR : Path = ROOT_DIR / RESULTS_DIR_NAME
 
 
 @dataclass
@@ -37,3 +45,12 @@ GAMMAS : List[float] = [0.01, 0.1, 0.5]
 # Plot settings
 INVENTORY_COLOR = "tab:blue"
 SYMMETRIC_COLOR = "tab:orange"
+
+
+# Output files, all saved in RESULTS_DIR
+TRAJECTORY_PLOT : Path = RESULTS_DIR / "trajectory.png"
+PNL_PLOT : Path = RESULTS_DIR / "pnl_distribution.png"
+INVENTORY_PLOT : Path = RESULTS_DIR / "inventory_distribution.png"
+GAMMA_PLOT : Path = RESULTS_DIR / "gamma_sensitivity.png"
+
+SUMMARY_CSV : Path = RESULTS_DIR / "summary.csv"
